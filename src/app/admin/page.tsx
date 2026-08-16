@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { prisma } from "@/lib/db";
+import { isoDate } from "@/lib/utils";
 import { Container } from "@/components/ui/Container";
 import { AdminNav } from "@/components/admin/AdminNav";
 import { BookingCard, type AdminBooking } from "@/components/admin/BookingCard";
@@ -37,7 +38,7 @@ export default async function AdminDashboardPage() {
     address: b.address,
     urgency: b.urgency,
     description: b.description,
-    date: b.date.toISOString(),
+    date: isoDate(b.date),
     timeSlot: b.timeSlot,
     status: b.status,
     smsOptIn: b.smsOptIn,

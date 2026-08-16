@@ -54,7 +54,7 @@ export function BookingCard({ booking }: { booking: AdminBooking }) {
             <StatusBadge label={booking.urgency} />
           </div>
           <p className="mt-0.5 text-sm text-slate">
-            {formatDate(new Date(booking.date))} · {booking.timeSlot}
+            {formatDate(new Date(booking.date + "T00:00:00"))} · {booking.timeSlot}
           </p>
         </div>
         <select
