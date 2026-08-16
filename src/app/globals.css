@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #0f172a;
+  --color-ink-2: #1e293b;
+  --color-slate: #334155;
+  --color-slate-light: #64748b;
+  --color-offwhite: #f8fafc;
+  --color-mist: #eef2f7;
+  --color-blue: #3b82f6;
+  --color-blue-dark: #1d4ed8;
+  --color-accent: #e11d48;
+  --color-accent-dark: #be123c;
+  --color-amber: #f59e0b;
+
+  --background: var(--color-offwhite);
+  --foreground: var(--color-ink);
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-slate: var(--color-slate);
+  --color-slate-light: var(--color-slate-light);
+  --color-offwhite: var(--color-offwhite);
+  --color-mist: var(--color-mist);
+  --color-blue: var(--color-blue);
+  --color-blue-dark: var(--color-blue-dark);
+  --color-accent: var(--color-accent);
+  --color-accent-dark: var(--color-accent-dark);
+  --color-amber: var(--color-amber);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-jakarta);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+@keyframes drip {
+  0% {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+.animate-drip {
+  animation: drip 2.4s ease-in infinite;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: ripple 2.5s ease-out infinite;
+}

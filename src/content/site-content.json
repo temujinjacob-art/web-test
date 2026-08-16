@@ -1,0 +1,209 @@
+{
+  "business": {
+    "name": "Sterling Plumbing Co.",
+    "tagline": "Ashford Bay's trusted plumbers, on call day and night.",
+    "phone": "(555) 010-2847",
+    "email": "hello@sterlingplumbingco.com",
+    "serviceArea": ["Ashford Bay", "Milbrook Heights", "Cape Rowan", "Thornfield", "Harlow Crossing", "Elderwood Park"],
+    "yearsInBusiness": 18,
+    "licenseNumber": "AB-PL-40217",
+    "address": "2214 Cannery Row, Ashford Bay, ST 04821"
+  },
+  "hero": {
+    "headline": "Plumbing problems don't wait. Neither do we.",
+    "subheadline": "From stubborn clogs to full repipes, Sterling Plumbing Co. keeps Ashford Bay's homes and businesses running clean and dry. Upfront pricing, licensed pros, no surprises.",
+    "primaryCta": "Book a Job",
+    "emergencyCta": "Call for Emergency Service"
+  },
+  "trustBar": [
+    "Licensed & Insured",
+    "24/7 Emergency Service",
+    "500+ 5-Star Reviews",
+    "Upfront, Flat-Rate Pricing",
+    "18 Years Serving Ashford Bay"
+  ],
+  "services": [
+    {
+      "slug": "drain-cleaning",
+      "name": "Drain Cleaning",
+      "shortDescription": "Slow or blocked drain? We clear it fast and find out why it happened.",
+      "heroHeadline": "Drains that actually stay clear.",
+      "longDescription": "A slow kitchen sink or a gurgling shower drain is usually the first sign of a bigger clog building somewhere in the line. Our Ashford Bay drain cleaning team uses video inspection and hydro-jetting to clear the blockage completely, not just punch a hole through it and call it done. That's the difference between a fix that lasts a week and one that lasts years.\n\nWe handle everything from single-fixture clogs to main line backups in homes and light commercial buildings across Ashford Bay, Milbrook Heights, and Cape Rowan. If tree roots, grease buildup, or old cast iron pipe are the real culprit, we'll show you the camera footage and explain your options before we touch a tool.\n\nMost calls are same-day, and every job comes with a flat quote before we start. No guessing, no drain-snake theater — just a clear pipe and a clear explanation of what we found.",
+      "bullets": [
+        "Video camera inspection included on stubborn clogs",
+        "Hydro-jetting for grease, roots, and scale buildup",
+        "Kitchen, bathroom, laundry, and main line service",
+        "Same-day appointments across the Ashford Bay area",
+        "Flat-rate pricing quoted before work begins",
+        "Written recommendations if repiping is the better long-term fix"
+      ],
+      "faqs": [
+        {"q": "How do I know if I need a plumber or if a plunger will do?", "a": "If a plunger clears it and stays clear for more than a day, you're fine. If the clog comes back, drains slowly on multiple fixtures, or you hear gurgling from other drains when one runs, that usually points to a deeper blockage that needs professional equipment."},
+        {"q": "Do you use chemical drain cleaners?", "a": "No. Chemical cleaners can damage older pipes and rarely clear the full blockage. We use mechanical snaking or hydro-jetting, which physically removes the clog without corroding your plumbing."},
+        {"q": "How much does drain cleaning cost?", "a": "Most single-fixture clogs run in a predictable flat-rate range we quote after a quick diagnosis. Main line clogs or jobs requiring camera inspection cost more, but you'll always get the number before we start, not after."}
+      ]
+    },
+    {
+      "slug": "water-heater-repair-installation",
+      "name": "Water Heater Repair & Installation",
+      "shortDescription": "Fast repairs and clean installs on tank and tankless water heaters.",
+      "heroHeadline": "Hot water, restored right.",
+      "longDescription": "Nothing derails a morning like a cold shower. Sterling Plumbing Co. repairs and installs both tank and tankless water heaters for homes and businesses throughout Ashford Bay and the surrounding towns, and we carry parts for most major brands so a repair doesn't turn into a multi-day wait.\n\nWhen a unit is past saving, we'll walk you through sizing and options honestly, including whether a tankless upgrade makes sense for your household and your water usage. Every installation is code-compliant, properly vented, and permitted where required, with old units hauled away as part of the job.\n\nWe've replaced water heaters in everything from century-old Ashford Bay bungalows to newer builds out in Elderwood Park, so we've seen the wiring quirks and tight closets. You get a straight answer on repair versus replace, a fair price, and hot water back on the same day in most cases.",
+      "bullets": [
+        "Tank and tankless repair, replacement, and new installation",
+        "Same-day service for most no-hot-water calls",
+        "Upfront comparison of repair cost vs. replacement",
+        "Code-compliant venting, permitting, and haul-away included",
+        "Parts on hand for most major residential brands",
+        "Light commercial water heater service available"
+      ],
+      "faqs": [
+        {"q": "Should I repair my water heater or replace it?", "a": "If your unit is under 8 years old and the tank itself isn't leaking, repair is usually the smarter call. Past that age, or with a leaking tank, replacement typically saves money over another repair cycle. We'll give you honest numbers for both."},
+        {"q": "Is a tankless water heater worth the upgrade?", "a": "For households with steady hot water demand or limited space, often yes — tankless units last longer and use less energy. For lower-usage homes, a well-sized tank unit can be the better value. We size it to your actual usage, not a sales quota."},
+        {"q": "How long does a water heater installation take?", "a": "Most tank replacements are completed in half a day. Tankless conversions can take longer if new venting or gas line work is needed, which we'll flag during the quote, not after we've started."}
+      ]
+    },
+    {
+      "slug": "leak-detection",
+      "name": "Leak Detection",
+      "shortDescription": "Find hidden leaks before they become water damage and higher bills.",
+      "heroHeadline": "Find the leak before it finds your floor.",
+      "longDescription": "A rising water bill, a damp patch on the wall, or a musty smell in the basement are often the only warning signs of a leak that's already doing damage behind the scenes. Our Ashford Bay leak detection team uses acoustic listening equipment and thermal imaging to pinpoint the source without tearing your walls or slab apart to go looking.\n\nWe check slab leaks, hidden pipe leaks, and fixture leaks for homeowners across Thornfield, Harlow Crossing, and Cape Rowan, and we give you a precise location and a repair plan before any demolition happens. That precision usually means a smaller repair, less drywall or flooring to replace, and a faster fix overall.\n\nIf you suspect a leak but can't find it, don't wait for it to show up as a stain or a spike in your water bill. Early detection is almost always the cheaper path.",
+      "bullets": [
+        "Acoustic and thermal leak detection, no blind digging",
+        "Slab leak, wall leak, and hidden pipe leak diagnosis",
+        "Precise location pinpointed before any repair work starts",
+        "Water bill and usage analysis to confirm a suspected leak",
+        "Minimally invasive repair recommendations",
+        "Documentation provided for insurance claims when needed"
+      ],
+      "faqs": [
+        {"q": "What are the signs of a hidden water leak?", "a": "Watch for an unexplained rise in your water bill, the sound of running water when everything is off, warm spots on the floor (a sign of a hot water slab leak), or musty smells and soft spots in flooring or drywall."},
+        {"q": "Can you find a leak without cutting into walls or floors?", "a": "In most cases, yes. Acoustic and thermal equipment lets us narrow the location closely enough that any opening we do make is small and targeted, rather than guessing across a wall or slab."},
+        {"q": "Will you provide documentation for my insurance claim?", "a": "Yes. We document the leak location, likely cause, and extent of damage found during detection, which most insurers accept as part of a claim."}
+      ]
+    },
+    {
+      "slug": "emergency-plumbing-repair",
+      "name": "Emergency Plumbing Repair",
+      "shortDescription": "Burst pipe, major leak, or backed-up sewer — we answer, day or night.",
+      "heroHeadline": "Plumbing emergency? We pick up.",
+      "longDescription": "Burst pipes and sewer backups don't check the clock, so neither do we. Sterling Plumbing Co. runs 24/7 emergency service across Ashford Bay and its surrounding neighborhoods, with a real person answering the phone and a truck dispatched fast, not a call center reading a script.\n\nWe carry the parts and equipment to shut off active leaks, clear sewer backups, and make safe repairs on the spot in most cases, whether it's 2 p.m. or 2 a.m. If a larger repair is needed once the immediate danger is handled, we'll explain the plan and the cost before moving forward, even during an emergency call.\n\nWater damage compounds by the hour, so the fastest response is usually the cheapest outcome. Keep our number saved — when something goes wrong, you want a plumber who already knows your address, not one you're finding for the first time in a panic.",
+      "bullets": [
+        "24/7 live dispatch, every day of the year",
+        "Rapid response across Ashford Bay and nearby towns",
+        "Burst pipe, sewer backup, and active leak response",
+        "Fully stocked trucks for on-the-spot repairs",
+        "Transparent pricing even on emergency calls",
+        "Follow-up repair plan if further work is needed"
+      ],
+      "faqs": [
+        {"q": "How fast can you get to an emergency?", "a": "In most of our Ashford Bay service area, we aim to have a plumber on-site within the hour for active emergencies like burst pipes or sewage backups. Response time can vary slightly by neighborhood and time of day."},
+        {"q": "What should I do while I wait for the plumber to arrive?", "a": "Shut off the main water valve if you have active flooding, and switch off electricity to any affected area if water is near outlets or fixtures. Avoid using drains or toilets if you suspect a sewer backup."},
+        {"q": "Does emergency service cost more than a regular appointment?", "a": "After-hours and immediate-dispatch calls carry a modest emergency rate, which we quote when you call. There's never a hidden surprise on the invoice — you'll know the number before we head out."}
+      ]
+    },
+    {
+      "slug": "repiping-fixture-installation",
+      "name": "Repiping & Fixture Installation",
+      "shortDescription": "Whole-home repipes and fixture upgrades, done clean and up to code.",
+      "heroHeadline": "New pipes, new fixtures, zero guesswork.",
+      "longDescription": "Old galvanized or corroded pipe doesn't announce itself with one dramatic failure — it shows up as chronic low pressure, discolored water, and pinhole leaks that keep recurring in different spots. When patch repairs stop making sense, Sterling Plumbing Co. handles full or partial repiping for homes across Ashford Bay, using durable copper or PEX depending on your home's layout and budget.\n\nWe also handle fixture installation on its own: new sinks, toilets, faucets, and tubs for renovations, or straight swaps for fixtures that have simply worn out. Every install is set level, sealed properly, and pressure-tested before we consider the job finished.\n\nRepiping is a bigger job, so we plan it to minimize disruption — sectioning the work, protecting floors and walls, and keeping water off for the shortest window possible. You'll get a clear scope, a firm price, and a home with reliable pressure and clean water when we're done.",
+      "bullets": [
+        "Full and partial home repiping in copper or PEX",
+        "New fixture installation: sinks, toilets, faucets, tubs",
+        "Pressure testing on every completed line",
+        "Work sectioned to limit water shutoff time",
+        "Floor and wall protection during interior work",
+        "Permitted and inspected where required by code"
+      ],
+      "faqs": [
+        {"q": "How do I know if my home needs repiping?", "a": "Warning signs include recurring pinhole leaks in different locations, persistently low water pressure, discolored or rusty water, and pipes older than 40-50 years, especially galvanized steel. A quick inspection can confirm whether repiping or targeted repair is the right call."},
+        {"q": "Copper or PEX — which is better for repiping?", "a": "Both are solid choices. Copper is durable and has a long track record; PEX is flexible, faster to install, and often more budget-friendly. The right choice depends on your home's layout, water chemistry, and budget, which we'll walk through with you."},
+        {"q": "How long does a whole-home repipe take?", "a": "Most single-family homes take two to four days depending on size and layout. We section the work so you're not without water the entire time, and we protect floors and walls throughout."}
+      ]
+    }
+  ],
+  "about": {
+    "headline": "Built in Ashford Bay, trusted for 18 years.",
+    "story": "Sterling Plumbing Co. started in 2008 with one van, one license, and a simple idea: tell customers the truth about what's wrong and what it costs before touching a wrench. Our founder had spent a decade working for larger outfits that treated every job as an upsell opportunity, and figured Ashford Bay homeowners deserved better than that.\n\nEighteen years later, we're still a locally owned crew, not a franchise, and every plumber on our trucks is licensed, background-checked, and trained to our standards, not just hired off a job board. We've fixed pipes in nearly every kind of building this area has, from the older homes near the harbor to new construction out in Elderwood Park, and we've built our reputation one honest quote at a time.\n\nWhat hasn't changed is the standard: show up when we say we will, explain the problem in plain language, quote a flat price before starting, and stand behind the work after we leave. That's why so many of our customers call us again for the next job, and why word of mouth is still where most of our new customers come from.",
+    "guarantees": [
+      "Upfront flat-rate pricing — the quote you get is the price you pay",
+      "Workmanship backed by a 2-year guarantee on all repairs",
+      "Licensed, insured, and background-checked technicians on every job",
+      "If we're late to a scheduled appointment, we'll waive the trip fee"
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Rachel M.",
+      "neighborhood": "Ashford Bay",
+      "quote": "Our kitchen drain backed up right before hosting Thanksgiving and Sterling had someone out within two hours. They snaked it, ran a camera to make sure it was fully clear, and didn't try to sell me anything I didn't need. Dinner happened on schedule.",
+      "rating": 5
+    },
+    {
+      "name": "Devon K.",
+      "neighborhood": "Milbrook Heights",
+      "quote": "Water heater died on a Sunday morning, ice cold shower and everything. They walked me through repair versus replacement over the phone, and had a new tankless unit installed by that evening. Genuinely didn't expect same-day service on a weekend.",
+      "rating": 5
+    },
+    {
+      "name": "Priya S.",
+      "neighborhood": "Cape Rowan",
+      "quote": "We had a water bill that kept climbing for months with no obvious cause. Sterling's leak detection team found a slab leak under our hallway in under an hour using some kind of listening equipment. Saved us from tearing up the whole floor guessing.",
+      "rating": 5
+    },
+    {
+      "name": "Marcus T.",
+      "neighborhood": "Thornfield",
+      "quote": "Pipe burst in our basement at 1 a.m. and I actually got a person on the phone, not a machine. Plumber was here in under 40 minutes and had the water shut off and a temporary fix in place before I'd finished mopping. Can't thank them enough.",
+      "rating": 5
+    },
+    {
+      "name": "Linda O.",
+      "neighborhood": "Harlow Crossing",
+      "quote": "Our 1960s house still had the original galvanized pipes and the pressure was awful in every bathroom. Sterling repiped the whole place in three days, kept the mess to a minimum, and now every faucet actually works like it should.",
+      "rating": 5
+    },
+    {
+      "name": "Ben A.",
+      "neighborhood": "Elderwood Park",
+      "quote": "Needed new fixtures installed for a bathroom remodel — toilet, faucet, and a new tub. The crew was precise, cleaned up after themselves, and everything passed inspection on the first try. Exactly the kind of no-drama job you hope for.",
+      "rating": 5
+    }
+  ],
+  "faq": [
+    {"q": "How much do your services cost?", "a": "We quote flat-rate pricing after a quick diagnosis, so you know the total cost before any work begins. Prices vary by job type and complexity, but you'll never see a surprise charge added after the fact."},
+    {"q": "How fast can you respond to an emergency?", "a": "For active emergencies like burst pipes or sewage backups, we aim to have a plumber on-site within the hour across most of our Ashford Bay service area. Our emergency line is answered 24/7, every day of the year."},
+    {"q": "What areas do you service?", "a": "We serve Ashford Bay and the surrounding communities, including Milbrook Heights, Cape Rowan, Thornfield, Harlow Crossing, and Elderwood Park. If you're unsure whether you're in our range, give us a call — we'll let you know."},
+    {"q": "Do you guarantee your work?", "a": "Yes. All repairs are backed by a 2-year workmanship guarantee, and installations follow manufacturer warranty terms on top of that. If something we fixed fails due to our workmanship, we make it right at no charge."},
+    {"q": "How do I book an appointment?", "a": "Call us or request service through our website, and we'll confirm a time window that works for you. For emergencies, call directly — we prioritize active leaks and no-water situations over scheduled bookings."},
+    {"q": "What payment options do you accept?", "a": "We accept all major credit cards, debit, checks, and offer financing options on larger jobs like repiping or water heater replacement. Ask about financing when you get your quote."},
+    {"q": "Are your plumbers licensed and insured?", "a": "Every technician we send is licensed, insured, and background-checked. We're a fully licensed plumbing contractor in the state, license number AB-PL-40217."},
+    {"q": "What should I expect during a service visit?", "a": "Your plumber will diagnose the issue, explain what's wrong in plain language, and provide a flat-rate quote before starting any work. We protect your floors and work area, and clean up fully before we leave."}
+  ],
+  "gallery": [
+    {"caption": "Main line clog cleared with hydro-jetting after repeated backups in a Cape Rowan kitchen."},
+    {"caption": "Corroded tank unit swapped for a tankless system in an Ashford Bay townhome, same-day install."},
+    {"caption": "Slab leak located with thermal imaging and repaired with a single, targeted floor opening."},
+    {"caption": "Emergency shutoff and repair of a burst supply line in a Thornfield basement, overnight call."},
+    {"caption": "Full copper repipe replacing 1960s galvanized lines in a Harlow Crossing home."},
+    {"caption": "New farmhouse sink and faucet installed as part of an Elderwood Park kitchen remodel."},
+    {"caption": "Sewer line root intrusion cleared and camera-verified in a Milbrook Heights property."},
+    {"caption": "Bathroom fixture upgrade — toilet, vanity faucet, and tub valve replaced in one visit."}
+  ],
+  "seo": {
+    "homeTitle": "Sterling Plumbing Co. | Ashford Bay Plumbers | 24/7 Emergency Service",
+    "homeDescription": "Sterling Plumbing Co. provides drain cleaning, water heater repair, leak detection, emergency plumbing, and repiping across Ashford Bay, Milbrook Heights, and Cape Rowan. Licensed, insured, and available 24/7.",
+    "homeKeywords": [
+      "plumber Ashford Bay",
+      "emergency plumbing Ashford Bay",
+      "drain cleaning Ashford Bay",
+      "water heater repair Ashford Bay",
+      "leak detection Ashford Bay",
+      "repiping Ashford Bay",
+      "licensed plumber near me",
+      "24/7 plumber Ashford Bay"
+    ]
+  }
+}

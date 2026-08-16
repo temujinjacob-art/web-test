@@ -1,0 +1,81 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// SQLite has no native enum type in Prisma; these fields are strings
+// constrained to a fixed set of values in application code (see src/lib/types.ts):
+// urgency: "STANDARD" | "URGENT" | "EMERGENCY"
+// status:  "PENDING" | "CONFIRMED" | "COMPLETED" | "CANCELLED"
+// payment status: "PENDING" | "SUCCEEDED" | "FAILED"
+// sms status: "QUEUED" | "SENT" | "FAILED"
+
+model Booking {
+  id          String        @id @default(cuid())
+  serviceSlug String
+  serviceName String
+  name        String
+  phone       String
+  email       String
+  address     String
+  zip         String
+  urgency     String        @default("STANDARD")
+  description String
+  date        DateTime
+  timeSlot    String
+  status      String        @default("PENDING")
+  smsOptIn    Boolean       @default(false)
+  depositCents Int          @default(0)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  photos   Photo[]
+  payment  Payment?
+  smsLogs  SmsLog[]
+
+  @@index([date, timeSlot])
+}
+
+model Photo {
+  id        String   @id @default(cuid())
+  bookingId String
+  booking   Booking  @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  filename  String
+  url       String
+  createdAt DateTime @default(now())
+}
+
+model BlockedSlot {
+  id        String   @id @default(cuid())
+  date      DateTime
+  timeSlot  String
+  reason    String?
+  createdAt DateTime @default(now())
+
+  @@unique([date, timeSlot])
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  bookingId      String        @unique
+  booking        Booking       @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  amountCents    Int
+  status         String        @default("PENDING")
+  stubReference  String
+  cardLastFour   String
+  createdAt      DateTime      @default(now())
+}
+
+model SmsLog {
+  id        String    @id @default(cuid())
+  bookingId String
+  booking   Booking   @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  toPhone   String
+  message   String
+  status    String   @default("QUEUED")
+  createdAt DateTime @default(now())
+}
