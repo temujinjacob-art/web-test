@@ -30,12 +30,18 @@ export function validatePhoto(file: File): string | null {
 // photos are written to Netlify Blobs and served back via /api/photos/[filename].
 // Locally (plain `next dev`, no Netlify runtime), they're written straight to
 // public/uploads for simplicity — no Blobs credentials needed for local dev.
+//
+// `NETLIFY=true` is only set during the *build* step, not at function runtime,
+// so we detect the runtime itself via LAMBDA_TASK_ROOT — Netlify Functions run
+// on AWS Lambda under the hood, and that var is always present there.
+const isServerlessRuntime = Boolean(process.env.LAMBDA_TASK_ROOT);
+
 export async function savePhoto(file: File): Promise<{ filename: string; url: string }> {
   const ext = safeExtension(file.name, file.type);
   const filename = `${nanoid(16)}${ext}`;
   const arrayBuffer = await file.arrayBuffer();
 
-  if (process.env.NETLIFY === "true") {
+  if (isServerlessRuntime) {
     const { getStore } = await import("@netlify/blobs");
     const store = getStore("photos");
     await store.set(filename, arrayBuffer, { metadata: { contentType: file.type } });
